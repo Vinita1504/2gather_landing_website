@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+@layer base {
+  :root {
+    /* Light mode - using calm off white background */
+    --background: 60 100% 97.1%; /* #FFFFF0 - calm off white */
+    --foreground: 0 0% 10.2%; /* dark text */
+    --card: 60 100% 97.1%;
+    --card-foreground: 0 0% 10.2%;
+    --popover: 60 100% 97.1%;
+    --popover-foreground: 0 0% 10.2%;
+    --primary: 238 93% 62.7%; /* #5054EF - cornflower blue */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 18 95% 61.6%; /* #F87B40 - electric orange */
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 34.5%; /* #585858 - gray */
+    --muted-foreground: 0 0% 60%;
+    --accent: 238 93% 62.7%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 238 93% 62.7%;
+    --chart-1: 18 95% 61.6%; /* electric orange */
+    --chart-2: 238 93% 62.7%; /* cornflower blue */
+    --chart-3: 224 47% 19.8%; /* midnight blue */
+    --chart-4: 0 0% 34.5%; /* gray */
+    --chart-5: 60 100% 97.1%; /* calm off white */
+    --radius: 0.5rem;
+  }
+  .dark {
+    /* Dark mode - blackish like Next.js theme */
+    --background: 0 0% 3.9%; /* Very dark gray/black */
+    --foreground: 0 0% 98%; /* Light text */
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 238 93% 62.7%; /* #5054EF - cornflower blue */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 18 95% 61.6%; /* #F87B40 - electric orange */
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 14.9%; /* Dark muted */
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 238 93% 62.7%;
+    --chart-1: 18 95% 61.6%; /* electric orange */
+    --chart-2: 238 93% 62.7%; /* cornflower blue */
+    --chart-3: 0 0% 98%; /* light text */
+    --chart-4: 0 0% 63.9%; /* muted foreground */
+    --chart-5: 0 0% 14.9%; /* dark border */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground transition-colors duration-300;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-surface-100 dark:bg-surface-dark-200;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-400 dark:bg-gray-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-500 dark:bg-gray-500;
+}
