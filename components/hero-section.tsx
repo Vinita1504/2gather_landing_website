@@ -6,13 +6,7 @@ import { Sparkles } from 'lucide-react'
 export function HeroSection() {
   return (
     <section className="relative bg-surface dark:bg-surface-dark overflow-hidden transition-colors duration-300">
-      {/* Background decorative elements */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -right-32 w-80 h-80 bg-primary-100 dark:bg-primary-500/20 rounded-full opacity-50 animate-float" />
-        <div className="absolute top-20 -left-40 w-60 h-60 bg-secondary-100 dark:bg-secondary-500/20 rounded-full opacity-50" />
-        <div className="absolute bottom-20 left-1/4 w-40 h-40 bg-gray-200 dark:bg-gray-500/20 rounded-full opacity-50 animate-float" />
-      </div>
-
+      
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-16 pb-20 lg:pt-24 lg:pb-28">
         <div className="mx-auto max-w-4xl text-center">
           {/* Small tagline */}
@@ -96,11 +90,7 @@ export function HeroSection() {
               </div>
             </div>
 
-            {/* Decorative circles */}
-            <div className="absolute -bottom-8 left-8 w-16 h-16 bg-primary-500 rounded-full opacity-60 animate-float" />
-            <div className="absolute -bottom-12 right-8 w-20 h-20 bg-gray-500 rounded-full opacity-60" />
-            <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 w-12 h-12 bg-secondary-500 rounded-full opacity-60 animate-float" />
-          </div>
+            </div>
         </div>
       </div>
     </section>

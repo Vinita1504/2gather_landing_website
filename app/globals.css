@@ -18,12 +18,12 @@
 
 @layer base {
   :root {
-    /* Light mode - using calm off white background */
-    --background: 60 100% 97.1%; /* #FFFFF0 - calm off white */
+    /* Light mode - using white background */
+    --background: 0, 0%, 98%; /* #FFFFF0 - white */
     --foreground: 0 0% 10.2%; /* dark text */
-    --card: 60 100% 97.1%;
+    --card: 0, 0%, 98%;
     --card-foreground: 0 0% 10.2%;
-    --popover: 60 100% 97.1%;
+    --popover: 0, 0%, 98%;
     --popover-foreground: 0 0% 10.2%;
     --primary: 238 93% 62.7%; /* #5054EF - cornflower blue */
     --primary-foreground: 0 0% 100%;

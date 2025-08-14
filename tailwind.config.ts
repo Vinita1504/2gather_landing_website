@@ -57,7 +57,7 @@ const config: Config = {
         },
         // Surface Colors
         surface: {
-          DEFAULT: '#FFFFF0', // Calm Off White
+          DEFAULT: '#FFFFFF', // White
           50: '#FFFFF0',
           100: '#FEFEF5',
           200: '#FDFDEB',
