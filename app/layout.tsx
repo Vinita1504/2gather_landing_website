@@ -1,9 +1,33 @@
 import './globals.css';
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
+import localFont from 'next/font/local';
 import { ThemeProvider } from '@/components/theme-provider';
 
-const inter = Inter({ subsets: ['latin'] });
+const lufga = localFont({
+  src: [
+    {
+      path: '../public/fonts/lufga/LufgaLight.ttf',
+      weight: '300',
+    },
+    {
+      path: '../public/fonts/lufga/LufgaRegular.ttf',
+      weight: '400',
+    },
+    {
+      path: '../public/fonts/lufga/LufgaMedium.ttf',
+      weight: '500',
+    },
+    {
+      path: '../public/fonts/lufga/LufgaSemiBold.ttf',
+      weight: '600',
+    },
+    {
+      path: '../public/fonts/lufga/LufgaBold.ttf',
+      weight: '700',
+    }
+  ],
+  variable: '--font-lufga',
+});
 
 export const metadata: Metadata = {
   title: '2gather - Where Vibes Belong',
@@ -17,7 +41,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={inter.className}>
+      <body className={lufga.variable}>
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"

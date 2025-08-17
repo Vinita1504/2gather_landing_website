@@ -8,6 +8,7 @@ import { FAQSection } from '@/components/faq-section'
 import { DownloadCTASection } from '@/components/download-cta-section'
 import { Footer } from '@/components/footer'
 
+
 export default function Home() {
   return (
     <div className="min-h-screen">
