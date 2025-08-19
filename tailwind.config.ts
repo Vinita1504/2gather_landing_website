@@ -135,6 +135,7 @@ const config: Config = {
       },
       fontFamily: {
         lufga: ['var(--font-lufga)', 'sans-serif'],
+        helveticaNeue: ['var(--font-helvetica-neue)', 'sans-serif'],
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',

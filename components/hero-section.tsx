@@ -23,7 +23,7 @@ export function HeroSection() {
           </h1>
 
           {/* Description */}
-          <p className="mx-auto mt-4 max-w-3xl  text-lg text-gray dark:text-surface-dark-600 leading-relaxed">
+          <p className="mx-auto mt-4 max-w-3xl  font-helveticaNeue  text-lg text-gray dark:text-surface-dark-600 leading-relaxed">
           Explore a diverse range of podcasts, from insightful interviews to captivating stories.
           Dive deep into the topics that matter, discover perspectives, and fuel your curiosity
           </p>
@@ -32,7 +32,7 @@ export function HeroSection() {
           {/* <div className="mt-8 cursor-pointer"> */}
             <Button 
               size="lg"
-              className=" mt-8 bg-primary-500 hover:bg-tertiary cursor-pointer text-white px-8 py-7 rounded-full text-lg transition-all duration-200  hover:scale-105 shadow-lg shadow-primary-500/25"
+              className=" mt-8  bg-primary-500 font-helveticaNeue font-medium hover:bg-tertiary cursor-pointer text-white px-8 py-7 rounded-full text-lg transition-all duration-200  hover:scale-105 shadow-lg shadow-primary-500/25"
             >
               Download App
             </Button>

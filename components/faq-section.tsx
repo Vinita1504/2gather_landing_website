@@ -38,9 +38,9 @@ export function FAQSection() {
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-3xl font-bold tracking-tight text-surface-900 dark:text-surface-dark-900 sm:text-4xl lg:text-5xl mb-4">
+          <h2 className="text-3xl font-lufga font-bold tracking-tight text-surface-900 dark:text-surface-dark-900 sm:text-4xl lg:text-5xl mb-4">
             Frequently
-            <span className="block">Asked Questions</span>
+            <span className="block mt-3">Asked Questions</span>
           </h2>
         </div>
 

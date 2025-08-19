@@ -25,15 +25,15 @@ export function MeetVoicesSection() {
   ]
 
   return (
-    <section className="py-16 lg:py-24 bg-surface dark:bg-surface-dark transition-colors duration-300">
+    <section className="py-16 bg-surface dark:bg-surface-dark transition-colors duration-300">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-3xl font-bold tracking-tight text-surface-900 dark:text-surface-dark-900 sm:text-4xl lg:text-5xl mb-4">
+          <h2 className="text-3xl font-bold font-lufga tracking-tight text-surface-900 dark:text-surface-dark-900 sm:text-4xl lg:text-5xl mb-4">
             Meet the Voices
-            <span className="block">Behind the Magic</span>
+            <span className="block mt-3">Behind the Magic</span>
           </h2>
-          <p className="mx-auto max-w-2xl text-lg text-surface-600 dark:text-surface-dark-600">
+          <p className="mx-auto max-w-2xl mt-4 font-helveticaNeue text-xl text-surface-600 dark:text-surface-dark-600">
             Discover the talented creators who inspire and entertain
           </p>
         </div>
@@ -41,7 +41,7 @@ export function MeetVoicesSection() {
         {/* Creators Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {creators.map((creator, index) => (
-            <div key={index} className="text-center group">
+            <div key={index} className="text-center group border border-border rounded-2xl p-4 bg-gray-50 dark:bg-gray-800">
               {/* Creator Image */}
               <div className="relative mb-6 mx-auto w-64 h-64 sm:w-full sm:h-64">
                 <div className="absolute inset-0 bg-surface-200 dark:bg-surface-dark-200 rounded-2xl overflow-hidden group-hover:scale-105 transition-transform duration-300">
@@ -63,10 +63,10 @@ export function MeetVoicesSection() {
 
               {/* Creator Info */}
               <div>
-                <h3 className="text-xl font-bold text-surface-900 dark:text-surface-dark-900 mb-2">
+                <h3 className="text-xl  font-lufga font-bold text-surface-900 dark:text-surface-dark-900 mb-2">
                   {creator.name}
                 </h3>
-                <p className="text-surface-600 dark:text-surface-dark-600">
+                <p className="text-surface-600 font-helveticaNeue dark:text-surface-dark-600">
                   {creator.show}
                 </p>
               </div>

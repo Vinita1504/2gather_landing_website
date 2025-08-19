@@ -17,7 +17,7 @@ export function StatsSection() {
   ]
 
   return (
-    <section className="bg-primary dark:bg-primary/30 py-16 lg:py-24 relative overflow-hidden">
+    <section className="bg-primary dark:bg-primary/30 py-16 lg:py-24 relative overflow-hidden ">
       {/* Background geometric pattern */}
       
       {/* Logo mark positioned at left top center */}
@@ -47,7 +47,7 @@ export function StatsSection() {
 
           {/* Right content - Description and Stats */}
           <div>
-            <p className="text-lg text-white mb-8 leading-relaxed">
+            <p className="text-lg font-helveticaNeue  text-white mb-8 leading-relaxed">
               Bringing together diverse voices and stories, our platform is
               built to inspire, inform, and engage listeners around the world
               —creating meaningful connections.
@@ -57,10 +57,10 @@ export function StatsSection() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
               {stats.map((stat, index) => (
                 <div key={index} className="text-center sm:text-left">
-                  <div className="text-3xl sm:text-4xl lg:text-5xl font-medium text-white mb-2">
+                  <div className="text-3xl sm:text-5xl lg:text-5xl font-medium font-helveticaNeue text-white mb-2">
                     {stat.value}
                   </div>
-                  <div className="text-white text-base ">
+                  <div className="text-white font-helveticaNeue text-lg ">
                     {stat.label}
                   </div>
                 </div>
