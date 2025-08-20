@@ -20,9 +20,14 @@ export default function Home() {
         <UniqueSection />
         <MeetVoicesSection />
         <FAQSection />
-        <DownloadCTASection />
       </main>
-      <Footer />
+      {/* CTA Section positioned as overlay above footer */}
+      <div className="relative bg-surface">
+        <div className="relative z-10 -mb-32">
+          <DownloadCTASection />
+        </div>
+        <Footer />
+      </div>
     </div>
   )
 }

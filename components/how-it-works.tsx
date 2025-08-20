@@ -1,6 +1,7 @@
-import { Hash, RefreshCw, Calendar, Trash2, Image as ImageIcon } from 'lucide-react'
+import { Hash, RefreshCw, Calendar, Trash2, Image as ImageIcon, Instagram, Twitter, Youtube } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import Image from 'next/image'
+import Link from 'next/link'
 
 export function HowItWorks() {
   const features = [

@@ -49,28 +49,28 @@ export function FAQSection() {
           {faqs.map((faq, index) => (
             <div
               key={index}
-              className="bg-white dark:bg-surface-dark-50 rounded-2xl border border-surface-200 dark:border-surface-dark-200 overflow-hidden transition-all duration-300 hover:shadow-lg"
+              className="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 overflow-hidden transition-all duration-300 shadow-sm hover:shadow-md"
             >
               <button
                 onClick={() => toggleFAQ(index)}
-                className="w-full px-6 py-6 text-left flex items-center justify-between hover:bg-surface-50 dark:hover:bg-surface-dark-100 transition-colors duration-200"
+                className="w-full px-6 py-6 text-left flex items-center justify-between hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors duration-200"
               >
-                <h3 className="text-lg font-semibold text-surface-900 dark:text-surface-dark-900 pr-4">
+                <h3 className="text-lg font-semibold text-gray-900 dark:text-white pr-4">
                   {faq.question}
                 </h3>
                 <div className="flex-shrink-0">
                   {openIndex === index ? (
-                    <ChevronUp className="w-5 h-5 text-surface-600 dark:text-surface-dark-600" />
+                    <ChevronUp className="w-5 h-5 text-gray-500 dark:text-gray-400" />
                   ) : (
-                    <ChevronDown className="w-5 h-5 text-surface-600 dark:text-surface-dark-600" />
+                    <ChevronDown className="w-5 h-5 text-gray-500 dark:text-gray-400" />
                   )}
                 </div>
               </button>
               
               {openIndex === index && (
                 <div className="px-6 pb-6">
-                  <div className="pt-2 border-t border-surface-200 dark:border-surface-dark-200">
-                    <p className="text-surface-600 dark:text-surface-dark-600 leading-relaxed">
+                  <div className="pt-2 border-t border-gray-200 dark:border-gray-700">
+                    <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
                       {faq.answer}
                     </p>
                   </div>

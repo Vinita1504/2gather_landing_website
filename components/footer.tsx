@@ -1,5 +1,7 @@
 import Link from 'next/link'
 import { Sparkles, Instagram, Twitter, Youtube } from 'lucide-react'
+import { Button } from '@/components/ui/button'
+import Image from 'next/image'
 
 export function Footer() {
   const companyLinks = [
@@ -29,51 +31,29 @@ export function Footer() {
   ]
 
   return (
-    <footer className="bg-surface dark:bg-surface-dark border-t border-surface-200 dark:border-surface-dark-200 transition-colors duration-300">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    <footer className="bg-tertiary sm:h-[90vh] text-white sm:pt-[16%] pt-[30%]">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-12">
           {/* Brand Section */}
           <div className="lg:col-span-2">
             <Link href="/" className="flex items-center space-x-2 mb-4">
-              <div className="relative">
-                <div className="w-8 h-8 bg-gradient-to-br from-primary-500 via-secondary-500 to-tertiary-500 rounded-lg flex items-center justify-center">
-                  <Sparkles className="w-5 h-5 text-white" />
-                </div>
-              </div>
-              <span className="text-2xl font-bold text-surface-foreground dark:text-surface-dark-foreground">
-                2gather
-              </span>
+              <Image src="/logo/white-logo.png" alt="2gather" width={150} height={100} />
             </Link>
-            <p className="text-surface-600 dark:text-surface-dark-600 mb-6 max-w-md">
+            <p className="text-white font-helveticaNeue mb-6 max-w-md">
               Your life, your vibe, your people. All in real life.
             </p>
             
-            {/* Social Links */}
-            <div className="flex space-x-4">
-              <Link 
-                href="#" 
-                className="w-10 h-10 bg-surface-100 dark:bg-surface-dark-100 rounded-full flex items-center justify-center hover:bg-primary-500 hover:text-white transition-colors duration-200"
-              >
-                <Instagram className="w-5 h-5" />
-              </Link>
-              <Link 
-                href="#" 
-                className="w-10 h-10 bg-surface-100 dark:bg-surface-dark-100 rounded-full flex items-center justify-center hover:bg-primary-500 hover:text-white transition-colors duration-200"
-              >
-                <Twitter className="w-5 h-5" />
-              </Link>
-              <Link 
-                href="#" 
-                className="w-10 h-10 bg-surface-100 dark:bg-surface-dark-100 rounded-full flex items-center justify-center hover:bg-primary-500 hover:text-white transition-colors duration-200"
-              >
-                <Youtube className="w-5 h-5" />
-              </Link>
-            </div>
+            {/* Download App Button */}
+            <Button 
+              className="bg-surface-100 hover:bg-primary-600 text-primary px-6 py-3 rounded-full font-medium mb-6 transition-colors duration-200"
+            >
+              Download App
+            </Button>
           </div>
 
           {/* Company Links */}
           <div>
-            <h3 className="text-lg font-semibold text-surface-900 dark:text-surface-dark-900 mb-4">
+            <h3 className="text-lg font-semibold text-white mb-4">
               Company
             </h3>
             <ul className="space-y-3">
@@ -81,26 +61,7 @@ export function Footer() {
                 <li key={link.name}>
                   <Link 
                     href={link.href}
-                    className="text-surface-600 dark:text-surface-dark-600 hover:text-primary-500 dark:hover:text-primary-400 transition-colors duration-200"
-                  >
-                    {link.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Features Links */}
-          <div>
-            <h3 className="text-lg font-semibold text-surface-900 dark:text-surface-dark-900 mb-4">
-              Features
-            </h3>
-            <ul className="space-y-3">
-              {featureLinks.map((link) => (
-                <li key={link.name}>
-                  <Link 
-                    href={link.href}
-                    className="text-surface-600 dark:text-surface-dark-600 hover:text-primary-500 dark:hover:text-primary-400 transition-colors duration-200"
+                    className="text-gray-400 hover:text-white transition-colors duration-200"
                   >
                     {link.name}
                   </Link>
@@ -111,7 +72,7 @@ export function Footer() {
 
           {/* Resources Links */}
           <div>
-            <h3 className="text-lg font-semibold text-surface-900 dark:text-surface-dark-900 mb-4">
+            <h3 className="text-lg font-semibold text-white mb-4">
               Resources
             </h3>
             <ul className="space-y-3">
@@ -119,7 +80,7 @@ export function Footer() {
                 <li key={link.name}>
                   <Link 
                     href={link.href}
-                    className="text-surface-600 dark:text-surface-dark-600 hover:text-primary-500 dark:hover:text-primary-400 transition-colors duration-200"
+                    className="text-gray-400 hover:text-white transition-colors duration-200"
                   >
                     {link.name}
                   </Link>
@@ -127,13 +88,57 @@ export function Footer() {
               ))}
             </ul>
           </div>
+
+          {/* Features Links */}
+          <div>
+            <h3 className="text-lg font-semibold text-white mb-4">
+              Features
+            </h3>
+            <ul className="space-y-3">
+              {featureLinks.map((link) => (
+                <li key={link.name}>
+                  <Link 
+                    href={link.href}
+                    className="text-gray-400 hover:text-white transition-colors duration-200"
+                  >
+                    {link.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            
+            {/* Social Links */}
+            <div className="mt-6">
+              <h4 className="text-sm font-medium text-gray-300 mb-3">Follow Us</h4>
+              <div className="flex space-x-3">
+                <Link 
+                  href="#" 
+                  className="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary-500 text-gray-400 hover:text-white transition-colors duration-200"
+                >
+                  <Instagram className="w-4 h-4" />
+                </Link>
+                <Link 
+                  href="#" 
+                  className="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary-500 text-gray-400 hover:text-white transition-colors duration-200"
+                >
+                  <Twitter className="w-4 h-4" />
+                </Link>
+                <Link 
+                  href="#" 
+                  className="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary-500 text-gray-400 hover:text-white transition-colors duration-200"
+                >
+                  <Youtube className="w-4 h-4" />
+                </Link>
+              </div>
+            </div>
+          </div>
         </div>
 
         {/* Bottom Section */}
-        <div className="mt-12 pt-8 border-t border-surface-200 dark:border-surface-dark-200">
+        <div className="mt-12 pt-8 border-t border-surface-100">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             {/* Copyright */}
-            <p className="text-surface-500 dark:text-surface-dark-500 text-sm">
+            <p className="text-surface-100 text-sm">
               © Copyright 2gather 2025
             </p>
 
@@ -143,11 +148,17 @@ export function Footer() {
                 <Link 
                   key={link.name}
                   href={link.href}
-                  className="text-surface-500 dark:text-surface-dark-500 hover:text-primary-500 dark:hover:text-primary-400 transition-colors duration-200 text-sm"
+                  className="text-surface-100 hover:text-secondary transition-colors duration-200 text-sm"
                 >
                   {link.name}
                 </Link>
               ))}
+              <Link 
+                href="#"
+                className="text-surface-100 hover:text-secondary transition-colors duration-200 text-sm"
+              >
+                Changelog
+              </Link>
             </div>
           </div>
         </div>
